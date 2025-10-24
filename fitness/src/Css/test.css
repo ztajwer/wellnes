@@ -1,0 +1,139 @@
+.wellnexTestimonialsSection {
+  padding: 100px 0;
+  text-align: center;
+}
+
+.wellnexTestimonialsContainer {
+  width: 90%;
+  max-width: 800px;
+  margin: auto;
+}
+
+.wellnexTestimonialsTitle {
+  font-size: 2.5rem;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.wellnexTestimonialsSubtitle {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+/* === Slider === */
+.wellnexSlider {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wellnexTestimonialCard {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.1);
+  padding: 40px 30px;
+  max-width: 600px;
+  transition: all 0.5s ease;
+}
+
+.wellnexQuoteIcon {
+  font-size: 2.5rem;
+  color: #00b894;
+  margin-bottom: 20px;
+}
+
+.wellnexTestimonialText {
+  font-size: 1.1rem;
+  color: #444;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.wellnexAuthorBox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.wellnexAuthorImg {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.wellnexAuthorName {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #222;
+}
+
+.wellnexAuthorLocation {
+  font-size: 0.9rem;
+  color: #777;
+}
+
+/* === Buttons === */
+.wellnexNavButton {
+  background: #00b894;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  transition: 0.3s ease;
+}
+
+.wellnexNavButton:hover {
+  background: #019b77;
+}
+
+.wellnexNavButton.left {
+  left: -70px;
+}
+
+.wellnexNavButton.right {
+  right: -70px;
+}
+
+/* === Dots === */
+.wellnexDots {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #ccc;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.dot.active {
+  background: #00b894;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .wellnexNavButton.left {
+    left: -40px;
+  }
+  .wellnexNavButton.right {
+    right: -40px;
+  }
+}

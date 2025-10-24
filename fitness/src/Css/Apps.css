@@ -1,0 +1,129 @@
+/* ================== ROOT & BASE ================== */
+:root {
+  --bg-light: #f8fafb;
+  --text-main: #1a1a1a;
+  --text-body: #555;
+  --accent-green: #3ecf8e;
+  --card-bg: #6be3ad11;
+  --btn-bg: #3ecf8e;
+  --btn-hover: #2eb178;
+  --border-light: #e0e0e0;
+  --radius: 16px;
+}
+
+.apps-section {
+  color: var(--text-main);
+  padding: 100px 8%;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.apps-subtitle {
+  font-size: 1.1rem;
+  margin: 10px 0 60px;
+  color: var(--text-body);
+}
+
+/* ================== GRID LAYOUT ================== */
+.apps-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+@media (min-width: 900px) {
+  .apps-grid {
+    flex-direction: row;
+    justify-content: center;
+    gap: 50px;
+  }
+}
+
+/* ================== APP CARD ================== */
+.app-card {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+  border: 1px solid var(--border-light);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  max-width: 520px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.app-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.1);
+}
+
+/* ================== IMAGE ================== */
+.app-img {
+  width: 100%;
+  object-fit: cover;
+  border-bottom: 1px solid var(--border-light);
+}
+
+/* ================== CONTENT ================== */
+.app-content {
+  padding: 30px;
+}
+
+.app-name {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+  color: var(--text-main);
+}
+
+.app-tagline {
+  font-size: 1rem;
+  color: var(--accent-green);
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.app-desc {
+  font-size: 0.95rem;
+  color: var(--text-body);
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+/* ================== FEATURES ================== */
+.app-features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px;
+}
+
+.app-features li {
+  font-size: 0.9rem;
+  color: var(--text-body);
+  padding-left: 18px;
+  position: relative;
+  margin-bottom: 8px;
+}
+
+.app-features li::before {
+  content: "•";
+  color: var(--accent-green);
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+/* ================== RESPONSIVE ================== */
+@media (max-width: 768px) {
+  .apps-title {
+    font-size: 2.1rem;
+  }
+
+  .app-card {
+    max-width: 100%;
+  }
+
+  .app-img {
+    height: 200px;
+  }
+}

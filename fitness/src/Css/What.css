@@ -1,0 +1,159 @@
+/* WhatNext.css - unique class names to avoid conflicts */
+
+/* Container */
+.wn-section {
+  background: #fbfdfc;
+  padding: 80px 6%;
+  color: #10221b;
+  font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+/* Inner wrap */
+.wn-wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Header */
+.wn-top {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.wn-lead {
+  margin: 0 auto;
+  max-width: 820px;
+  color: #465c55;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+/* Main layout: illustration + cards */
+.wn-main {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 36px;
+  align-items: center;
+}
+
+/* illustration block */
+.wn-illus {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.wn-illus-img {
+  width: 100%;
+  max-width: 460px;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 1px solid #e6f3ec;
+  box-shadow: 0 8px 26px rgba(15, 60, 47, 0.06);
+}
+
+/* Cards column */
+.wn-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  align-items: start;
+}
+
+/* Individual cards */
+.wn-card {
+  display: flex;
+  gap: 18px;
+  background: linear-gradient(180deg, #ffffff 0%, #fbfffb 100%);
+  border-radius: 14px;
+  padding: 18px 20px;
+  border: 1px solid #e6efe8;
+  align-items: flex-start;
+  box-shadow: 0 8px 20px rgba(15, 60, 47, 0.04);
+  transition: transform 0.28s ease, box-shadow 0.28s ease;
+}
+
+.wn-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 36px rgba(15, 60, 47, 0.08);
+}
+
+/* icon area */
+.wn-card-icon {
+  flex: 0 0 64px;
+  width: 64px;
+  height: 64px;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #f1fff6 0%, #f8fff9 100%);
+  display: grid;
+  place-items: center;
+  border: 1px solid #e1f6e9;
+}
+
+/* title + text */
+.wn-card-title {
+  margin: 4px 0 6px;
+  color: #114e3f;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.wn-card-desc {
+  margin: 0;
+  color: #47655b;
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+
+/* CTA block under cards */
+.wn-cta {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.wn-cta-text {
+  color: #3f6a5d;
+  font-size: 0.97rem;
+  margin: 0;
+}
+
+/* Responsive layout for larger screens */
+@media (min-width: 980px) {
+  .wn-main {
+    grid-template-columns: 48% 52%;
+    gap: 36px;
+  }
+
+  .wn-cards {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .wn-card {
+    padding: 20px 22px;
+  }
+}
+
+/* Smaller devices: stack and make cards vertical */
+@media (max-width: 720px) {
+  .wn-section {
+    padding: 56px 5%;
+  }
+
+  .wn-illus-img {
+    max-width: 100%;
+  }
+
+  .wn-card {
+    flex-direction: row;
+    padding: 14px 16px;
+  }
+
+  .wn-card-icon {
+    width: 56px;
+    height: 56px;
+  }
+}

@@ -1,0 +1,148 @@
+.connect-section {
+  padding: 120px 20px;
+  text-align: center;
+  color: #0c3525;
+  font-family: "Poppins", sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+.connect-section::before {
+  content: "";
+  position: absolute;
+  top: -50px;
+  left: -50px;
+  width: 150px;
+  height: 150px;
+  background: radial-gradient(circle, rgba(76, 191, 166, 0.2), transparent);
+  border-radius: 50%;
+}
+
+.connect-section::after {
+  content: "";
+  position: absolute;
+  bottom: -60px;
+  right: -60px;
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(circle, rgba(76, 191, 166, 0.15), transparent);
+  border-radius: 50%;
+}
+
+.connect-title {
+  font-size: 2.6rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #186453;
+}
+
+.connect-sub {
+  font-size: 1.1rem;
+  color: #4c6963;
+  margin-bottom: 40px;
+}
+
+.connect-sub span {
+  color: #4cbfa6;
+  font-weight: 600;
+}
+
+.connect-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* ================= Modal ================= */
+
+.connect-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(10, 46, 54, 0.2);
+  backdrop-filter: blur(5px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.connect-modal {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  width: 90%;
+  max-width: 420px;
+  animation: slideIn 0.6s ease forwards;
+}
+
+.connect-modal h3 {
+  font-size: 1.6rem;
+  margin-bottom: 8px;
+  color: #0c2f35;
+  text-align: center;
+}
+
+.connect-modal p {
+  text-align: center;
+  font-size: 0.95rem;
+  margin-bottom: 25px;
+}
+
+.connect-modal form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.connect-modal input,
+.connect-modal select {
+  padding: 12px 15px;
+  border: 1.5px solid #cde3df;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: 0.2s;
+}
+
+.connect-modal input:focus,
+.connect-modal select:focus {
+  border-color: #4cbfa6;
+}
+
+.connect-submit {
+  background: linear-gradient(135deg, #4cbfa6, #3ca68f);
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.connect-submit:hover {
+  transform: translateY(-2px);
+}
+
+.connect-error {
+  color: #d84b4b;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
